@@ -1,0 +1,6 @@
+Segment,BaseSegment,Cluster,Customers,Avg Recency (days),Avg Frequency (orders),Avg Monetary (GBP),Median Recency (days),Median Frequency,Median Monetary (GBP),Revenue (GBP),% of Customers,% of Revenue
+Champions,Champions,3,379,13.67,19.35,12012.92,8.0,14.0,5635.07,4552896.12,8.77,54.77
+Loyal Customers,Loyal Customers,1,965,19.82,5.45,1971.43,17.0,5.0,1661.44,1902434.7,22.32,22.88
+New Customers,New Customers,2,869,30.33,1.57,366.02,26.0,1.0,334.48,318069.05,20.1,3.83
+At-Risk Customers,At-Risk Customers,4,997,111.0,3.0,1255.44,87.0,3.0,944.1,1251672.75,23.06,15.06
+Hibernating Customers,Hibernating Customers,0,1114,217.53,1.19,258.88,219.0,1.0,231.7,288395.07,25.76,3.47
