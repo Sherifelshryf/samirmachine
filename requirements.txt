@@ -1,0 +1,25 @@
+# RFM Customer Segment Studio - Python dependencies
+# Install with:  pip install -r requirements.txt
+
+# Data processing
+pandas>=2.2
+numpy>=1.26
+openpyxl>=3.1        # read the .xlsx dataset
+pyarrow>=14.0        # fast parquet cache of the raw data
+
+# Machine learning
+scikit-learn>=1.4
+joblib>=1.3          # save / load the trained model
+
+# Visualisation
+matplotlib>=3.8
+seaborn>=0.13
+plotly>=5.20
+
+# Dashboard
+streamlit>=1.50
+
+# Notebook and tests
+ipykernel>=6.29      # run notebooks/RFM_Analysis.ipynb in Jupyter or VS Code
+nbformat>=5.9
+pytest>=8.0

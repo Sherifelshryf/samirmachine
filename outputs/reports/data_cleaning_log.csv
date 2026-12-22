@@ -1,0 +1,9 @@
+Step,Rows before,Rows removed,Rows after,% of raw removed,Reason
+1. Standardise data types,541909,0,541909,0.0,"Identifiers stored as trimmed text, dates as datetime, quantities and prices as numbers. Rows whose date/quantity/price could not be parsed are removed."
+2. Remove exact duplicates,541909,5268,536641,0.97,"Identical rows (same invoice, product, quantity, time, price, customer) are data-entry repeats and would double-count spending."
+3. Remove missing CustomerID,536641,135037,401604,24.92,"RFM describes individual customers. A transaction without a customer cannot be attributed to anyone, so it cannot contribute to any RFM profile."
+4. Remove cancellations and reversed purchases,401604,11732,389872,2.16,"Cancellation invoices (prefix 'C') are refunds, not purchases. 2,860 original purchase lines that were exactly cancelled (same customer, product and quantity) are removed too, so refunded orders are not counted as spending."
+5. Remove non-standard invoices,389872,0,389872,0.0,Invoice numbers that are not purely numeric (e.g. 'A' bad-debt adjustments) are accounting entries rather than sales.
+6. Remove zero/negative quantity,389872,0,389872,0.0,A sale must contain at least one item. Remaining negative quantities are stock corrections or returns without a 'C' invoice.
+7. Remove zero/negative unit price,389872,39,389833,0.01,Items with a price of 0 are free samples or system adjustments; they carry no monetary value and would distort average-price statistics.
+8. Remove non-product stock codes,389833,1488,388345,0.27,"Codes such as POST (postage), M (manual), D (discount), BANK CHARGES and AMAZONFEE are fees or adjustments, not products the customer chose to buy."
